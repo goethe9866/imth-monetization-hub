@@ -1,10 +1,129 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>이므쓰 추천 링크</title>
-<style>body{font-family:sans-serif;max-width:480px;margin:40px auto;padding:0 20px;text-align:center;background:#fff8f0}h1{font-size:24px}a{display:block;margin:12px 0;padding:16px;background:#fff;border:1px solid #eee;border-radius:14px;color:#222;text-decoration:none;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.05)}small{color:#888}</style></head>
-<body><h1>이므쓰(imth) 추천 링크</h1><p>직접 골라본 시즌 추천템이에요.</p>
-<a href="https://naver.me/FjmFwWLM">상주 곶감 1kg 실속형</a>
-<a href="https://naver.me/x52ikSzL">알룰로스 유자청 450g</a>
-<a href="https://naver.me/FOR8T0Mm">6년근 홍삼정 스틱 200포</a>
-<a href="https://naver.me/GhwOLL5U">듀플렉스 대용량 가습기 3.5L</a>
-<a href="https://naver.me/FBMWppzi">꾸망 탄소매트 전기요 싱글</a>
-<a href="https://www.instagram.com/imthreadstar/">인스타그램 @imthreadstar</a>
-<small>제휴 링크를 통해 구매하시면 일정 수수료를 받을 수 있어요.</small></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이므쓰(imth) 추천 링크 — 메인 허브로 통합</title>
+  <meta name="description" content="이므쓰(imth) 추천 링크는 메인 링크 허브(https://goethe9866.github.io/)로 통합되었습니다.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://goethe9866.github.io/">
+  <meta http-equiv="refresh" content="0; url=https://goethe9866.github.io/#picks">
+  <script>window.location.replace("https://goethe9866.github.io/#picks");</script>
+  <style>
+    :root {
+      --bg: #f5f0e6;
+      --card: #fffdf8;
+      --ink: #231c14;
+      --ink-2: #4d4336;
+      --muted: #7c7060;
+      --line: rgba(48, 36, 22, 0.10);
+      --terra: #c4552d;
+      --shadow: 0 1px 2px rgba(40, 28, 12, 0.04), 0 14px 34px -16px rgba(40, 28, 12, 0.16);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14110d;
+        --card: #1f1a14;
+        --ink: #f5eee2;
+        --ink-2: #d9cfc0;
+        --muted: #a99d8c;
+        --line: rgba(255, 255, 255, 0.09);
+        --terra: #f08a62;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+        "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 520px at 88% -12%, rgba(234, 163, 29, 0.16), transparent 62%),
+        radial-gradient(760px 460px at -12% 8%, rgba(196, 85, 45, 0.12), transparent 60%),
+        var(--bg);
+      line-height: 1.55;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+    }
+    main {
+      width: 100%;
+      max-width: 440px;
+      padding: 32px 28px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--card);
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--ink-2);
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      font-weight: 800;
+      color: #fffaf0;
+      background: linear-gradient(135deg, #e79a2c 0%, #c4552d 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 6px 14px -6px rgba(196, 85, 45, 0.6);
+    }
+    h1 {
+      margin: 22px 0 0;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.3;
+    }
+    p {
+      margin: 12px 0 0;
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 24px;
+      height: 50px;
+      padding: 0 26px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn:hover { background: var(--terra); color: #fffaf0; transform: translateY(-2px); }
+    .url {
+      display: block;
+      margin-top: 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="brand-mark" aria-hidden="true">이</span> 이므쓰 <small>imth</small></div>
+    <h1>이므쓰(imth) 추천 링크는<br>메인 허브로 통합되었습니다.</h1>
+    <p>잠시 후 메인 링크 허브의 ‘추천 픽’으로 자동 이동합니다.<br>이동하지 않으면 아래 버튼을 눌러 주세요.</p>
+    <a class="btn" href="https://goethe9866.github.io/#picks">메인 허브로 이동하기 →</a>
+    <span class="url">https://goethe9866.github.io/</span>
+  </main>
+</body>
+</html>
